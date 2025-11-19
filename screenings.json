@@ -1,0 +1,11 @@
+[
+    {
+        "id": "20251119200917John Doe",
+        "candidate_name": "John Doe",
+        "interviewer_email": "interviewer@example.com",
+        "profile_name": "Java Developer",
+        "date": "2025-11-19",
+        "status": "completed",
+        "score": 85
+    }
+]

@@ -1,0 +1,21 @@
+{
+    "profiles": [
+        {
+            "name": "Java Developer",
+            "categories": [
+                "Java",
+                "Databases"
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "text": "What are the main principles of OOP?",
+            "category": "Java"
+        },
+        {
+            "text": "What is a primary key?",
+            "category": "Databases"
+        }
+    ]
+}
