@@ -1,0 +1,8 @@
+[
+    {
+        "name": "Interviewer User",
+        "email": "interviewer@example.com",
+        "password": "$2b$12$GSQnamSwJaf5tMBNjvD5J.2w.L.OD8HTMTjYvdR/NiVykSfBh4yea",
+        "role": "interviewer"
+    }
+]
